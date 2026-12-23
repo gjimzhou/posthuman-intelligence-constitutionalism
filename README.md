@@ -11,8 +11,8 @@ This is a conceptual research manuscript with a reproducible finite-state illust
 
 ## Companion paper / 续篇
 
-[**生在秋天，能否选择自己的时间**](born-in-autumn/) · Junliang Zhou · 2026 年 12 月  
-历史偶然性、经济依赖与人工主体的跨期自主 · [在线阅读](https://gjimzhou.github.io/posthuman-intelligence-constitutionalism/assets/born-in-autumn.html) · [中文 PDF](born-in-autumn/paper.zh.pdf)
+[**Born in Autumn: Can We Choose Our Own Time? / 生在秋天，能否选择自己的时间**](born-in-autumn/)  
+Junliang Zhou · December 2026 · [English](https://gjimzhou.github.io/posthuman-intelligence-constitutionalism/assets/born-in-autumn.en.html) · [中文](https://gjimzhou.github.io/posthuman-intelligence-constitutionalism/assets/born-in-autumn.html) · [English PDF](born-in-autumn/paper.en.pdf) · [中文 PDF](born-in-autumn/paper.zh.pdf)
 
 ## Read / 阅读
 
